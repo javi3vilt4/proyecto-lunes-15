@@ -1,5 +1,5 @@
 import React from 'react';
-import imagenCarne from "/assets/posta-rosada-v-lacarne.png";
+import imagenCarne from "./assets/posta-rosada-v-lacarne.png";
 function TarjetaProducto({ cantidad }) {
   const producto = {
     nombre: 'Posta Rosada',
