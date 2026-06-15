@@ -27,7 +27,7 @@ function TarjetaProducto({ cantidad }) {
         style={{ width: '100%', height: 'auto', maxHeight: '150px', objectFit: 'cover', marginBottom: '15px' }}
       />
       
-      {/}
+    
       <h2 style={{ margin: '0 0 10px 0' }}>{producto.nombre}</h2>
       <p style={{ margin: '5px 0' }}>Precio: ${producto.precio.toLocaleString('es-CL')}</p>
       <p style={{ margin: '5px 0' }}>Cantidad: {cantidadNumerica}</p>
